@@ -7,12 +7,12 @@ Ozonexpress — площадка для продажи и покупки тов�
 
 [Продавец](https://github.com/lnstnkv/OzonExpress/wiki/Продавец)
 
-[Модератор](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Модератор)
+[Модератор](https://github.com/lnstnkv/OzonExpress/wiki/Модератор)
 
-[Техподдержка](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Техподдержка)
+[Техподдержка](https://github.com/lnstnkv/OzonExpress/wiki//Техподдержка)
 
-[Товар](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Товар)
+[Товар](https://github.com/lnstnkv/OzonExpress/wiki/Товар)
 
-[Оплата](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Оплата)
+[Оплата](https://github.com/lnstnkv/OzonExpress/wiki/Оплата)
 
-[Доставка](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Доставка)
+[Доставка](https://github.com/lnstnkv/OzonExpress/wiki/Доставка)
