@@ -3,16 +3,16 @@ Ozonexpress — площадка для продажи и покупки тов�
 
 Общие положения
 
-[Покупатель](https://www.notion.so/5cc77b14ffe14367bacb8d95cb14700d)
+[Покупатель](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Покупатель)
 
-[Продавец](https://www.notion.so/5bba3a8b905d4c508c7b17e50d49c617)
+[Продавец](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Продавец)
 
-[Модератор](https://www.notion.so/39f26ba5b79149479a1710396184ec83)
+[Модератор](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Модератор)
 
-[Техподдержка](https://www.notion.so/3a508260ec9d4596ba135c994f2faab4)
+[Техподдержка](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Техподдержка)
 
-[Товар](https://www.notion.so/c195cb1606d1433cab7a0701ab6a2583)
+[Товар](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Товар)
 
-[Оплата](https://www.notion.so/a5c80496f12941b0abca7827497288c3)
+[Оплата](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Оплата)
 
-[Доставка](https://www.notion.so/99dff5cc79064da68068be8b7fd3b736)
+[Доставка](https://github.com/lnstnkv/OzonExpress/wiki/OZON%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81/Доставка)
